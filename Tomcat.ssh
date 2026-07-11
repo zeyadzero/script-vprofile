@@ -75,7 +75,7 @@ firewall-cmd --reload
 echo "Downloading source code..."
 mkdir -p /home/vagrant
 cd /home/vagrant
-git clone -b Master https://github.com/zeyadzero/vprofile.git
+git clone -b main https://github.com/zeyadzero/vprofile.git
 
 # Update configuration
 echo "Updating configuration..."
